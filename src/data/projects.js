@@ -1,0 +1,9 @@
+const projects = [
+  { id: 1, title: "Brand Identity — Luminary Co.", category: "Branding", description: "Full visual identity system including logo, color palette, typography, and brand guidelines.", tags: ["Logo", "Print", "Guidelines"], year: "2024", image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80" },
+  { id: 2, title: "E-Commerce Redesign — Volta", category: "Web Design", description: "Complete UX/UI overhaul of an electric vehicle accessories platform.", tags: ["UX", "UI", "Figma"], year: "2024", image: "https://images.unsplash.com/photo-1558655146-d09347e92766?w=600&q=80" },
+  { id: 3, title: "Campaign — Solstice Festival", category: "Campaign", description: "Multi-channel marketing campaign for an annual music festival.", tags: ["Print", "Social", "Motion"], year: "2023", image: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80" },
+  { id: 4, title: "Mobile App — Fauna", category: "Product Design", description: "iOS/Android app design for a wildlife tracking and conservation platform.", tags: ["Mobile", "UX", "Prototype"], year: "2023", image: "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&q=80" },
+  { id: 5, title: "Editorial — Terrain Magazine", category: "Editorial", description: "Art direction and layout design for a quarterly print and digital publication.", tags: ["Print", "Layout", "Typography"], year: "2023", image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" },
+  { id: 6, title: "Dashboard — Meridian Analytics", category: "Web Design", description: "Data visualization dashboard for a SaaS analytics platform.", tags: ["Dashboard", "Data Viz", "UI"], year: "2022", image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" },
+];
+export default projects;
